@@ -1,14 +1,3 @@
-## Problem Definition 1.1
-
-Traditional marble maze games rely on manual tilting, which limits precision and control over the movement of the ball. There is a need to develop an automated and interactive system that can accurately control the tilt of the maze board. The system controls two-axis movement, ensuring smooth operation, better accuracy, and improved user interaction.
-
-## Problem Definition 1.2
-
-The system must be designed with limited budget, regulated power supply, and compact size. The prototype should operate using a stable 5V–6V power supply, use lightweight but strong materials for the maze board, and maintain mechanical stability during tilting. Additionally, the overall design must remain cost-effective, safe, and portable while ensuring reliable servo motor operation and smooth ball movement within the maze.
-
-## Problem Definition 1.3
-
-The system should perform specific functions such as receiving user input through a joystick, processing the input using an Arduino microcontroller, and controlling servo motors to tilt the maze board along the X and Y axes. These functions must work together to produce smooth and accurate board movement, allowing the marble to move through the maze in a controlled manner.
 
 ## Problem Statement
 
