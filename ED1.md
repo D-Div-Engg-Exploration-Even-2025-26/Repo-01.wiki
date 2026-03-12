@@ -17,6 +17,4 @@
 | How does the system reset the board position? | The Arduino returns servos to the neutral 0° position |  | yes |  |
 
 
-## Problem Definition
 
-The problem is to design and develop a microcontroller-based servo-operated ball maze system that provides precise and controlled tilting along two axes (X and Y). Traditional maze boards rely on manual hand movement, which lacks accuracy and repeatability. Therefore, an embedded system solution is required to control platform inclination using PWM-driven servo motors interfaced with an Arduino.
