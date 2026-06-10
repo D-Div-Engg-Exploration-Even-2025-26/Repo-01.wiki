@@ -1,86 +1,41 @@
 7.1 MOTOR SIZING CALCULATIONS
 MOTOR CALCULATIONS
 
-Total mass of the moving mechanism = 0.5 kg (500 g) (replace with your actual mass if known)
+MOTOR CALCULATIONS:
 
-Total force:
+Mass of maze board (20 cm × 20 cm) = 250 gms
 
-F=mg
-F=0.5×9.81
-F=4.905N
+Mass of hurdles and obstacles = 30 gms
 
-Assuming coefficient of friction:
+Mass of ball = 20 gms
 
-μ=0.1
+Mass of support structure = 50 gms
 
-Force required to move the load:
+Total weight = 350 gms
 
-F
-r
-	​
+Total force = 0.35 × 9.81 = 3.43 N
 
-=μF
-F
-r
-	​
+Coefficient of friction between moving parts = 0.13
 
-=0.1×4.905
-F
-r
-	​
+The net horizontal force = 0.13 × 3.43 = 0.446 N
 
-=0.4905N
+BACK DRIVING TORQUE REQUIRED = 15 N-mm
 
-Assuming wheel radius = 3 cm = 0.03 m
+TOTAL TORQUE (INCLUDING F.O.S = 1.5)
 
-Required torque:
+= 15 × 1.5
 
-T=F
-r
-	​
+= 22.5 N-mm
 
-×r
-T=0.4905×0.03
-T=0.0147N−m
-
-Including Factor of Safety (F.O.S = 1.5):
-
-T
-total
-	​
-
-=0.0147×1.5
-T
-total
-	​
-
-=0.022N−m
-
-THEREFORE:- THE MOTOR SELECTED IS A 60 RPM DC GEARED MOTOR OPERATING AT 12V WHICH CAN PROVIDE SUFFICIENT TORQUE TO DRIVE THE MAZE GAME MECHANISM.
+THEREFORE:- THE MOTOR SELECTED IS A 60 RPM DC GEARED MOTOR OPERATING AT 12V WHICH PRODUCES SUFFICIENT TORQUE TO DRIVE THE MAZE GAME MECHANISM.
 
 7.2 ADAPTER CALCULATIONS
-ADAPTER SELECTION
+ADAPTER SELECTION:
 
 Motor Voltage = 12V
 
-Motor Current = 0.5A (typical)
+Motor Current Rating = 0.5A
 
-Power:
+POWER VALUE = 12 × 0.5 = 6W
 
-P=V×I
-P=12×0.5
-P=6W
-
-Therefore:
-
-A 12V, 2A ADAPTER IS SUITABLE FOR OPERATING THE 60 RPM DC MOTOR AND PROVIDES ADEQUATE CURRENT FOR RELIABLE OPERATION OF THE MAZE GAME.
-
-If this is for your project report/viva, most teachers usually accept the simpler version:
-
-Motor: 60 RPM DC Geared Motor, 12V
-Adapter: 12V, 2A
-Power = 12 × 2 = 24 W
-
-and then state:
-
-"Hence a 12V, 2A adapter is selected to drive the 60 RPM DC geared motor used in the maze game."
+BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTOR.
